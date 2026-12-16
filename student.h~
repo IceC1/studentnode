@@ -1,0 +1,18 @@
+#include<iostream>
+
+using namespace std;
+
+Class Student {
+ public:
+  Student(char* set_first, char* set_last, int set_id, float set_gpa);
+  ~Student();
+  char* getFirst();
+  char* getLast();
+  int getId();
+  float getGpa();
+ private:
+  char* first;
+  char* last;
+  int id;
+  float gpa;
+}:
